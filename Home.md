@@ -4,6 +4,7 @@ Welcome to the DocQ.AI wiki!
 
 ## Table of Contents
 
+* [App Screenshots](https://github.com/craftisan/docQ.AI/wiki/Screenshots)
 * [System Requirements](#system-requirements)
 * [Local Setup](#local-setup)
 
