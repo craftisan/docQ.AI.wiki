@@ -1,4 +1,4 @@
-<a href="https://github.com/user-attachments/assets/7564f4fb-e949-42e0-820d-f9912f82d58e">
+<a target="_blank" href="https://github.com/user-attachments/assets/7564f4fb-e949-42e0-820d-f9912f82d58e">
 <img width="700" height="400" alt="1" src="https://github.com/user-attachments/assets/7564f4fb-e949-42e0-820d-f9912f82d58e" />
 </a>
 <img width="700" height="400" alt="2" src="https://github.com/user-attachments/assets/77e5db6b-7675-4882-a223-b502901e5c12" />
