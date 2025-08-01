@@ -2,7 +2,7 @@ Welcome to the DocQ.AI wiki!
 
 # DocQ.ai - RAG based Document Search Application
 
-![DocQ.ai App](https://github.com/user-attachments/assets/c7e26611-90f5-4565-9a30-f778be297b09)
+![DocQ.ai App](https://github.com/user-attachments/assets/29adc4da-ac25-4d87-b442-7a62c8bdd085)
 
 ## Table of Contents
 
